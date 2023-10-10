@@ -1,6 +1,6 @@
 Welcome to the Secret wiki!
 
-Secret is about generating a new secure password you can use, without having to store them somewhere and risking to have them stolen, or simply lost.
+Secret is about generating new secure passwords you can use, without having to store them somewhere and risking to have them stolen, or simply lost.
 
 Type `scrt get [website] [username] [key]` to generate your first hash!
 

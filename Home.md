@@ -9,6 +9,4 @@ You decide the key: it can be made of any character but have to be 8-long (for n
 And the hash generated already have all character usually required: uppercase and lowercase letters, digits and a special character.
 More custom hashes will be implemented in the near future.
 
-Theorically, if anybody was to try finding the key back from a leaked password, he would have just 1 possibility out of 8192 of finding the right one. And future implementation have already been thought to diminish this probability, and will come out soon!
-
 For any other functionality, type `scrt help`, and enjoy the simplicity!
